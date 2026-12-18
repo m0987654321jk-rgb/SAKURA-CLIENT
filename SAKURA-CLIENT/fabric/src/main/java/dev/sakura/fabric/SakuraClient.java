@@ -6,7 +6,6 @@ import net.fabricmc.api.ClientModInitializer;
 import net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientTickEvents;
 import net.fabricmc.fabric.api.client.keymapping.v1.KeyMappingHelper;
 import net.minecraft.client.KeyMapping;
-import net.minecraft.client.Minecraft;
 import net.minecraft.resources.Identifier;
 
 public final class SakuraClient implements ClientModInitializer {
@@ -22,13 +21,11 @@ public final class SakuraClient implements ClientModInitializer {
     public void onInitializeClient() {
 
         openGuiKey = KeyMappingHelper.registerKeyMapping(
-        new KeyMapping(
-                "key.sakura.open_gui",
-                InputConstants.Type.KEYBOARD,
-                344,
-                CATEGORY
-        )
-);
+                new KeyMapping(
+                        "key.sakura.open_gui",
+                        InputConstants.Type.KEYBOARD,
+                        344,
+                        CATEGORY
                 )
         );
 
