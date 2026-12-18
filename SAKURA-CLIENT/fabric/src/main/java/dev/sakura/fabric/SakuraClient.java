@@ -22,11 +22,13 @@ public final class SakuraClient implements ClientModInitializer {
     public void onInitializeClient() {
 
         openGuiKey = KeyMappingHelper.registerKeyMapping(
-                new KeyMapping(
-                        "key.sakura.open_gui",
-                        InputConstants.Type.KEYBOARD,
-                        InputConstants.KEY_RIGHT_SHIFT,
-                        CATEGORY
+        new KeyMapping(
+                "key.sakura.open_gui",
+                InputConstants.Type.KEYBOARD,
+                344,
+                CATEGORY
+        )
+);
                 )
         );
 
