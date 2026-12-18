@@ -103,7 +103,6 @@ public final class SakuraScreen extends Screen {
     }
 
     private void refreshModuleWidgets() {
-        clearWidgets();
         init();
     }
 
@@ -114,8 +113,6 @@ public final class SakuraScreen extends Screen {
             int mouseY,
             float delta
     ) {
-        extractBackground(graphics, mouseX, mouseY, delta);
-
         int left = Math.max(12, (width - 520) / 2);
         int top = Math.max(12, (height - 330) / 2);
 
@@ -215,6 +212,7 @@ public final class SakuraScreen extends Screen {
                 false
         );
 
+        // Draw buttons and other widgets
         super.extractRenderState(
                 graphics, mouseX, mouseY, delta
         );
@@ -244,4 +242,3 @@ public final class SakuraScreen extends Screen {
         }
     }
 }
-
